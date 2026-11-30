@@ -1,6 +1,6 @@
 ## Hi, I'm Suhas
 
-I'm a B.Sc. (Hons) Computer Science and Data Analytics student at **IIT Patna**.
+I'm a BS-MS student in Computer Science and Data Analytics at **IIT Patna**.
 I like building practical things with Python, from web apps to small automation tools,
 and I'm currently learning more about data analysis and machine learning.
 
