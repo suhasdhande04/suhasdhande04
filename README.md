@@ -4,6 +4,8 @@ I'm a B.Sc. (Hons) Computer Science and Data Analytics student at **IIT Patna**.
 I like building practical things with Python, from web apps to small automation tools,
 and I'm currently learning more about data analysis and machine learning.
 
+**Portfolio:** [suhasdhande04.github.io](https://suhasdhande04.github.io)
+
 ### Projects
 
 | Project | What it does | Tech |
